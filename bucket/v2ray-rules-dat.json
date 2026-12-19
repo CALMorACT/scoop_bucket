@@ -1,14 +1,14 @@
 {
-    "version": "202612182203",
+    "version": "202612192203",
     "homepage": "https://github.com/Loyalsoldier/v2ray-rules-dat",
     "description": "Enhanced edition of V2Ray rules dat files.",
     "license": "GPL-3.0-or-later",
     "url": [
-        "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612182203/rules.zip",
+        "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612192203/rules.zip",
         "https://github.com/CALMorACT/hola_bucket/raw/master/scripts/v2ray-rules-search.ps1"
     ],
     "hash": [
-        "312b1c9667c72d9922b20cb653d81324c9dca85dc55eed56b07fabd812d4ebc6",
+        "01d5c9490f30523b28b9f4d50208d58cb0e55f93a5167c88c0277bcaf43e939e",
         "c189578c79940f3ab935df8c27d0e2e1ca9773acc7ef61f772f83e7c2523e700"
     ],
     "depends": "v2ray",
